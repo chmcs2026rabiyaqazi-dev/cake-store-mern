@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:3000/api/cakes",
+  baseURL: "https://cake-store-mern.onrender.com/api/cakes",
 });
 
 export default API;
